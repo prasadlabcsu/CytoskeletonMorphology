@@ -128,7 +128,7 @@ shortobjs.cmo
 
 ### Run Cytosim
 
-Follow the Cytosim documentation and obtain the executables:
+Follow the Cytosim documentation ( https://gitlab.com/f-nedelec/cytosim ) and obtain the executables:
 
 ```
 sim
@@ -140,7 +140,7 @@ report
 
 ### Extract force data
 
-Example command:
+For a default config file name (config.cym), the report command ( https://gitlab.com/f-nedelec/cytosim-2023/-/blob/master/doc/sim/report.md ) is as follows:
 
 ```bash
 report fiber:force > fibre_forces.txt
@@ -152,11 +152,12 @@ Store resulting `.txt` files in the:
 forces/
 ```
 
-directory.
+directory, in the respective condition folder.
 
 ---
 
-### Generate simulation snapshots
+### Generate simulation snapshots 
+Generate snapshots of the simulation using the play commmand ( https://gitlab.com/f-nedelec/cytosim/-/blob/main/doc/main/executables.md )
 
 ```bash
 play movie
@@ -175,6 +176,8 @@ Movies are stored in:
 ```
 movies/
 ```
+
+directory, in the respective condition folder.
 
 To contain a minimum working example, the respective forces and videos for 3 replicates for 2 cases (4.1 and 4.2 cases) can be made available.
 
@@ -230,7 +233,7 @@ Input filament data must include:
 | `posX_col` | x coordinate |
 | `posY_col` | y coordinate |
 
-For each fiber there should be data for multiple positions along the filament.
+As long as the required data columns are present and the corresponding column names are input in the code, any filament data (including skeletonized data from other methods) can be analyzed. For each fiber, there should be data for multiple positions along the fiber, given in order. Read in the dataframes, and add/remove number of sections accordingly, and change `label_alias` and `label_alias_rigcomp` dictionaries to account for new classes.
 
 ---
 
@@ -262,10 +265,9 @@ The notebook generates:
 - Haralick feature datasets
 - PCA embeddings
 - UMAP embeddings
-- Excel output files
-- Visualization plots.
+- Save plots and analysis files.
 
-Any video can be analysed provided the regex is configured according to the name and path.
+Any video can be analysed provided the regex is configured according to the name and path. Even single images can be analysed provided a dummy column for frames is provided. For different classes, change the sections and `label_alias` and `label_alias_rigcomp` dictionaries to account for new classes. 
 
 ---
 
