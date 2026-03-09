@@ -179,7 +179,11 @@ movies/
 
 directory, in the respective condition folder.
 
-To contain a minimum working example, the respective forces and videos for 3 replicates for 2 cases (4.1 and 4.2 cases) can be made available.
+---
+
+### Minimum working example
+
+For a minimum working example, the respective forces and videos for 3 replicates for 2 cases (4.1 and 4.2 cases) can be made available.
 
 ---
 
