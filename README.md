@@ -183,7 +183,7 @@ directory, in the respective condition folder.
 
 ### Minimum working example
 
-For a minimum working example, the respective forces and videos for 3 replicates for 2 cases (4.1 and 4.2 cases) can be made available.
+For a minimum working example, the respective forces and videos for 3 replicates for 2 cases (4.1 and 4.2 cases) can be made available [here](https://drive.google.com/file/d/1xtlSJvkbinUo9GysHwhODddI4kIviGGA/view?usp=sharing).
 
 ---
 
