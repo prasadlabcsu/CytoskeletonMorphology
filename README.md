@@ -7,6 +7,8 @@ Code and analysis pipelines associated with the paper:
 bioRxiv (2026).  
 https://doi.org/10.64898/2026.03.01.708800
 
+ACCEPTED: APS Open Science (September 2, 2026) https://journals.aps.org/apsos/accepted/10.1103/b8cz-s9ld
+
 ---
 
 # Environment Setup (Windows)
@@ -274,6 +276,39 @@ The notebook generates:
 Any video can be analysed provided the regex is configured according to the name and path. Even single images can be analysed provided a dummy column for frames is provided. For different classes, change the sections and `label_alias` and `label_alias_rigcomp` dictionaries to account for new classes. 
 
 ---
+
+# Evaluating Combined Features (Both Haralick and Filament Features at once)
+
+### 1. Run the analysis above to generate the datafiles for haralick and filament features analysis
+
+By default (if the notebooks are run as is), the datafiles will be generated in 
+
+```
+pca_files
+```
+
+### 2. Run notebook
+
+Place the notebook:
+
+```
+CombinedFeaturesAnalysis.ipynb
+```
+
+in the same directory as `inicon`.
+
+### Output
+
+The notebook generates:
+
+- Combined feature datasets
+- PCA embeddings
+- UMAP embeddings
+- Save plots and analysis files.
+
+Any set that contains BOTH haralick and filament files can be analysed, assuming the paths are correct and they exist together (Eg. Haralick for Case 1 and Filament Features for Case 2 cannot be analysed together)
+---
+
 
 # Example: Experimental Image Analysis
 
